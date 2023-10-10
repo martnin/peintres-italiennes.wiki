@@ -1,0 +1,1 @@
+Il serait intéressant de voir s'il existe des témoignages/traces, au fil des siècles, de parcours artistiques similaires, d'un statut social similaire ou d'autres éléments congruents, afin de comprendre dans quels contextes ces femmes peintres ont émergé et combien d'entre elles ont obtenu une reconnaissance sociale et artistique. 
