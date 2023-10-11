@@ -1,1 +1,2 @@
-Dans cette recherche, j'ai décidé d'analyser les classes : Personnes, Lieu, Travaux, Parcours académique.
+Dans cette recherche, j'ai décidé d'analyser ses classes d'objet : 
+Personne, Lieu, Oeuvre artistique , Parcours académique
