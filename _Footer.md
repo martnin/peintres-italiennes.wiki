@@ -1,0 +1,1 @@
+Dans cette recherche, j'ai décidé d'analyser les classes : Personnes, Lieu, Travaux, Parcours académique.
