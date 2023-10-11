@@ -1,4 +1,4 @@
-Dans cette recherche, j'ai décidé d'analyser ses classes d'objet : 
+Dans cette recherche, j'ai décidé d'analyser ces classes d'objet : 
 * Personne
    * Nom
    * Date de naissance 
