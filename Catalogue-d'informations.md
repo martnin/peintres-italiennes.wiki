@@ -1,9 +1,9 @@
-##Catalogue d'informations 
+# Catalogue d'informations 
 ---------
 Ce catalogue contient une liste de classes d'objets, ainsi que de leurs propriétés et relations.
 
 
-Personne
+## Personne
 ---------
    * Nom
    * Date de naissance 
@@ -11,20 +11,20 @@ Personne
    * Instruction
    * Occupation  
 
-Organisation 
+## Organisation 
 -------
    * Nom 
    * Type 
    * Lieu 
 
-Lieu
+## Lieu
 ------
    * Ville 
    * Région 
    * Lieu de production artistique 
    * cordonnées géographiques 
 
-Oeuvre artistique
+## Oeuvre artistique
 -------
    * Nom 
    * Date 
@@ -32,7 +32,7 @@ Oeuvre artistique
    * Technique
    * Mouvement artistique  
 
-Parcours académique
+## Parcours académique
 ------
    * Académie 
    * Maitre 
@@ -40,5 +40,5 @@ Parcours académique
    * Date 
 
 
-Relations entre objets
+# Relations entre objets
 ----------------------
