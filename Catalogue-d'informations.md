@@ -2,6 +2,7 @@ Ce catalogue contient une liste de classes d'objets, ainsi que de leurs proprié
 Dans cette recherche, j'ai décidé d'analyser ces classes d'objet : 
 
 * Personne
+---------
    * Nom
    * Date de naissance 
    * Lieu de naissance 
@@ -9,11 +10,13 @@ Dans cette recherche, j'ai décidé d'analyser ces classes d'objet :
    * Occupation  
 
 * Organisation 
+-------
    * Nom 
    * Type 
    * Lieu 
 
 * Lieu
+------
    * Ville 
    * Région 
    * Lieu de production artistique 
@@ -21,6 +24,7 @@ Dans cette recherche, j'ai décidé d'analyser ces classes d'objet :
    * Latitude
 
 * Oeuvre artistique
+-------
    * Nom 
    * Date 
    * Lieu d'exposition 
@@ -28,7 +32,12 @@ Dans cette recherche, j'ai décidé d'analyser ces classes d'objet :
    * Mouvement artistique  
 
 * Parcours académique
+------
    * Académie 
    * Maitre 
    * Lieu 
    * Date 
+
+
+Relations entre objet
+----------------------
