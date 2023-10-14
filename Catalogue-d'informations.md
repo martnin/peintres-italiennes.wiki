@@ -20,8 +20,7 @@ Lieu
    * Ville 
    * Région 
    * Lieu de production artistique 
-   * Longitude 
-   * Latitude
+   * cordonnées géographiques 
 
 Oeuvre artistique
 -------
