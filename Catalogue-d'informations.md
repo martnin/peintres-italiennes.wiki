@@ -1,5 +1,7 @@
+Catalogue d'informations 
+---------
 Ce catalogue contient une liste de classes d'objets, ainsi que de leurs propriétés et relations.
-Dans cette recherche, j'ai décidé d'analyser ces classes d'objet : 
+
 
 Personne
 ---------
