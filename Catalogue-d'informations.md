@@ -1,5 +1,6 @@
 Catalogue d'informations 
 ---------
+---------
 Ce catalogue contient une liste de classes d'objets, ainsi que de leurs propriétés et relations.
 
 
