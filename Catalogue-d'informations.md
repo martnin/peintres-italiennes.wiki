@@ -2,6 +2,7 @@
 ---------
 Ce catalogue contient une liste de classes d'objets, ainsi que de leurs propriétés et relations.
 
+Pour accéder à davantage au corpus, merci de visiter la page d'accueil du [Donne artiste](https://it.wikipedia.org/wiki/Progetto:WikiDonne/Donne_artiste/Voci)
 
 ## Personne
 ---------
