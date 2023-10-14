@@ -39,5 +39,5 @@ Parcours académique
    * Date 
 
 
-Relations entre objet
+Relations entre objets
 ----------------------
