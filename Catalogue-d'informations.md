@@ -1,4 +1,6 @@
+Ce catalogue contient une liste de classes d'objets, ainsi que de leurs propriétés et relations.
 Dans cette recherche, j'ai décidé d'analyser ces classes d'objet : 
+
 * Personne
    * Nom
    * Date de naissance 
@@ -6,10 +8,17 @@ Dans cette recherche, j'ai décidé d'analyser ces classes d'objet :
    * Instruction
    * Occupation  
 
+* Organisation 
+   * Nom 
+   * Type 
+   * Lieu 
+
 * Lieu
    * Ville 
    * Région 
    * Lieu de production artistique 
+   * Longitude 
+   * Latitude
 
 * Oeuvre artistique
    * Nom 
