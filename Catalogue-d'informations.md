@@ -4,7 +4,7 @@ Ce catalogue contient une liste de classes d'objets, ainsi que de leurs proprié
 
 Pour accéder à davantage au corpus, merci de visiter la page d'accueil du Wikipedia [Donne artiste](https://it.wikipedia.org/wiki/Progetto:WikiDonne/Donne_artiste/Voci)
 
-Pour les individus voir les exemples [que contient ce ficher](https://uninech-my.sharepoint.com/:x:/g/personal/nina_martignoni_unine_ch/EYMz8n1uhmdNs_cRIi0NHnEByMPIlZduVk2IevGnnm_T-g?e=ViwrYO)
+
 ## Personne
 ---------
    * Nom
