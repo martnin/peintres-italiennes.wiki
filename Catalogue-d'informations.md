@@ -23,7 +23,6 @@ Pour accéder à davantage au corpus, merci de visiter la page d'accueil du Wiki
 ------
    * Ville 
    * Région 
-   * Lieu de production artistique 
    * cordonnées géographiques 
 
 ## Oeuvre artistique
@@ -42,5 +41,8 @@ Pour accéder à davantage au corpus, merci de visiter la page d'accueil du Wiki
    * Date 
 
 
-# Relations entre objets
+# Relation entre objets
 ----------------------
+   * Relation entre peintre et villes 
+   * Relation entre peintre et techniques artistiques, sujets représentés 
+   * Relation entre peintre et académies 
