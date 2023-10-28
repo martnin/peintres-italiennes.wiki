@@ -24,7 +24,7 @@ Pour accéder à davantage au corpus, merci de visiter la page d'accueil du Wiki
    * Nom
    * Date de naissance 
    * Lieu de naissance 
-   * Instruction
+   * Instrution
    * Occupation  
 
 ## Organisation 
