@@ -41,4 +41,5 @@ Pour accéder à davantage au corpus, merci de visiter la page d'accueil du Wiki
 ----------------------
    * Relation entre peintre et villes : une artiste est née dans un ville 
    * Relation entre peintre et techniques artistiques, sujets représentés : une artiste est spécialisée dans une techniques artistiques 
-   * Relation entre peintre et académies : une artiste a fait son apprentissage dans un académie/écoles/atelier 
+   * Relation entre peintre et académies : une artiste a fait son apprentissage dans un académie/écoles/atelier
+   * Relation entre oeuvre et peintre : une artiste a fait un oeuvre
