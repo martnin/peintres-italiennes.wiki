@@ -76,19 +76,19 @@ Pour accéder à davantage au corpus, merci de visiter la page d'accueil du Wiki
    
 # Conceptualisation des relations selon le modèle conceptuel 
 -----------------
-personne (pk_personne, nom, prenom, fk_date de naissance, notes)
-appellation (pk_appellation, pk_person, name, sources, notes)
-organisation (pk_organisation, nom, fk_lieu géographique, définition, notes)
-métier (pk_metier, nom, définition, notes)
-poursuite (pk_poursuite, fk_personne, fk_metier, fk_organisation,annee_de_debut, annee_de_fin)
-date de naissance (pk_date de naissance, date, fk_lieu géographique, notes)
-géographie (pk_géographie, nom, région, longitude, latitude, notes)
-artefact (pk_artefact, nom, date, définition, fk_type, fk_information, notes) 
-technique (pk_technique, nom, définition, notes) 
-sujet artistique (pk_sujet artistique, nom, définition, notes)
+* personne (pk_personne, nom, prenom, fk_date de naissance, notes)
+* appellation (pk_appellation, pk_person, name, sources, notes)
+* organisation (pk_organisation, nom, fk_lieu géographique, définition, notes)
+* métier (pk_metier, nom, définition, notes)
+* poursuite (pk_poursuite, fk_personne, fk_metier, fk_organisation,annee_de_debut, annee_de_fin)
+* date de naissance (pk_date de naissance, date, fk_lieu géographique, notes)
+* géographie (pk_géographie, nom, région, longitude, latitude, notes)
+* artefact (pk_artefact, nom, date, définition, fk_type, fk_information, notes) 
+* technique (pk_technique, nom, définition, notes) 
+* sujet artistique (pk_sujet artistique, nom, définition, notes)
 
-relation_sujet artistique_personne (pk_relation sp, fk_sujet artistique, fk_personne, fk_pourstuite) 
-relation_technique_personne (pk_relation tp, fk_technique, fk_personne, fk_poursuite) 
-relation_lieu_personne (pk_relation lp, fk_lieu, fk_personne) 
-relation_métier paternelle_personne (pk_relation mp, fk_métier paternelle, fk_personne)
+* relation_sujet artistique_personne (pk_relation sp, fk_sujet artistique, fk_personne, fk_pourstuite) 
+* relation_technique_personne (pk_relation tp, fk_technique, fk_personne, fk_poursuite) 
+* relation_lieu_personne (pk_relation lp, fk_lieu, fk_personne) 
+* relation_métier paternelle_personne (pk_relation mp, fk_métier paternelle, fk_personne)
 
