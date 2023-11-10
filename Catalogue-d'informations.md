@@ -63,14 +63,14 @@ Pour accéder à davantage au corpus, merci de visiter la page d'accueil du Wiki
 
 # Relation entre objets
 ----------------------
-## **Persistent items **(Endurants) = Relations qui durent dans le temps 
+## Persistent items (Endurants) = Relations qui durent dans le temps 
    * Relation entre personne et date : une personne nait à une date 
    * Relation entre personne et lieu: une personne est nait dans un lieu
    * Relation entre personne et métier du père: une personne a un père qui exerce un métier 
    * Relation entre personne et académie : une artiste a fait son apprentissage dans un académie/écoles/atelier
    * Relation entre oeuvre et personne : une artiste a fait un oeuvre
  
-## **Temporal Entities **(Perdurants) = Relations qui changent dans le temps
+## Temporal Entities (Perdurants) = Relations qui changent dans le temps
    * Relation entre une personne et le sujet artistique
    * Relation entre une personne et la technique artistique 
    
