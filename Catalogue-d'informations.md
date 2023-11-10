@@ -39,9 +39,14 @@ Pour accéder à davantage au corpus, merci de visiter la page d'accueil du Wiki
    * Région 
    * cordonnées géographiques 
 
-## Oeuvre 
+## Artefact (=oeuvre)  
 -------
-   * Technique  
+   * Nom
+   * Date 
+
+## Technique 
+------------
+   * Nom   
 
 ## Sujet artistique 
 -------------------
@@ -49,7 +54,7 @@ Pour accéder à davantage au corpus, merci de visiter la page d'accueil du Wiki
 
 ## Métier 
 ------------
-   * typologie de métier 
+   * typologie de métier
 
 ## Métier paternelle 
 --------------------
@@ -58,8 +63,14 @@ Pour accéder à davantage au corpus, merci de visiter la page d'accueil du Wiki
 
 # Relation entre objets
 ----------------------
-   * Relation entre personne et villes : une artiste est née dans un ville 
-   * Relation entre personne et technique artistique : une artiste est spécialisée dans une technique artistique 
+## **Persistent items **(Endurants) = Relations qui durent dans le temps 
+   * Relation entre personne et date : une personne nait à une date 
+   * Relation entre personne et lieu: une personne est nait dans un lieu
+   * Relation entre personne et métier du père: une personne a un père qui exerce un métier 
    * Relation entre personne et académie : une artiste a fait son apprentissage dans un académie/écoles/atelier
    * Relation entre oeuvre et personne : une artiste a fait un oeuvre
-   * Relation entre sujet et personne : une personne représenté une typologie de sujet 
+ 
+## **Temporal Entities **(Perdurants) = Relations qui changent dans le temps
+   * Relation entre une personne et le sujet artistique
+   * Relation entre une personne et la technique artistique 
+   
