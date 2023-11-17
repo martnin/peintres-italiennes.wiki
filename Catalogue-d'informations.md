@@ -5,19 +5,20 @@ Ce catalogue contient une liste de classes d'objets, ainsi que de leurs proprié
 Pour accéder à davantage au corpus, merci de visiter la page d'accueil du Wikipedia [Donne artiste](https://it.wikipedia.org/wiki/Progetto:WikiDonne/Donne_artiste/Voci)
 
 ## Classe
-**Personne** = dans cette classe nous pouvons retrouver les individus (peintres italiennes) avec leur propriétés plus importantes pour répondre à la question de départ, tels que la date de naissance, le lieu de naissance, leur instruction (école/académie fréquentée), et leur occupation (quel type d'artiste: graveur, miniaturiste, peintres, portraitiste).  
+**Activité ** = dans cette classe nous pouvons retrouver les individus de mon analyse, à savoir les femmes artistes italiennes de XVI au XXe siècle. J'ai décidé de nommer la classe "activité" car tous les individus sont des artistes et j'ai donc décidé de les regrouper dans la classe "activité", à savoir "artistes". Parmi les personnes analysées figuraient également les pères artistes de certaines femmes artistes, afin de comprendre combien de femmes sont issues d'une famille d'artistes. 
 
-**Organisation** = pour organisation nous entendons les écoles/académies/atelier d'art qui ont accueilli comme élèves les femmes peintres italiennes analysées. Outre le nom de l'organisation, nous trouvons également sa localisation, afin de comprendre comment elles sont réparties dans les régions italiennes. Nous pouvons retrouver aussi des autodidactes.   
+**Organisation** = pour organisation nous entendons les écoles/académies/atelier d'art qui ont accueilli comme élèves les femmes peintres italiennes analysées. Outre le nom de l'organisation. Nous pouvons retrouver aussi des autodidactes.   
 
 **Lieu** = dans cette classe, nous trouvons les villes dans lesquelles les femmes peintres ont vécu, la région dans laquelle elles se trouvent et leurs coordonnées géographiques. L'objectif est de voir s'il existe, selon les périodes, des pôles de regroupement et de production, et comment ils évoluent dans le temps. 
 
-**Oeuvre** = dans cette classe, nous étudions les différentes techniques utilisées par les femmes peintres italiennes. Afin de déterminer s'il existe des techniques ou des sujets plus fréquents que d'autres.
+**Artefact** = dans cette classe, nous avons les oeuvres d'art des artistes 
+
+**Type** = dans cette classe, liée à l'artefact, nous spécifions le type d'œuvre d'art (peinture à l'huile, héliogravure, dessin,...) 
 
 **Sujet représenté** = Type de sujet que l'on peut trouver dans les œuvres d'art (portraits d'hommes, portraits de femmes, portraits de personnalités politiques, paysages, objets abstraits, natures mortes, ...) 
 
-**Métier** = Type de travail dans le domaine de l'art effectué par des artistes féminins : peintres, sculpteurs, graveurs, interprètes.
+**Métier** = Type de travail dans le domaine de l'art effectué par des artistes féminins : peintres, sculpteurs, graveurs, interprètes, nonne.
 
-**Métier paternelle** =  Travail exercé par la figure paternelle. Il est intéressant de voir s'il y a beaucoup de filles de peintres qui suivent les traces de leur père
 
 ## Personne
 ---------
@@ -42,12 +43,12 @@ Pour accéder à davantage au corpus, merci de visiter la page d'accueil du Wiki
 ## Artefact (=oeuvre)  
 -------
    * Nom
-   * Date 
+   * Date   
 
-## Technique 
-------------
-   * Nom   
-
+## Type 
+----------
+   * Nom
+   
 ## Sujet artistique 
 -------------------
    * sujet représenté 
@@ -56,9 +57,7 @@ Pour accéder à davantage au corpus, merci de visiter la page d'accueil du Wiki
 ------------
    * typologie de métier
 
-## Métier paternelle 
---------------------
-   * métier
+
 
 
 # Relation entre objets
