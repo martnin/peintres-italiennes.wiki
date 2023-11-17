@@ -23,10 +23,8 @@ Pour accéder à davantage au corpus, merci de visiter la page d'accueil du Wiki
 ## Personne
 ---------
    * Nom
-   * Date de naissance 
-   * Lieu de naissance 
-   * Instrution
-   * Occupation  
+   * Prénom
+ 
 
 ## Organisation 
 -------
