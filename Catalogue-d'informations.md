@@ -7,25 +7,12 @@ Pour accéder à davantage au corpus, merci de visiter la page d'accueil du Wiki
 La première étape du travail consiste à créer un ficher avec les individus que nous allons analyser à l'intérieur. 
 
 Dans ce fichier : 
-        * chaque feuille (ou table) correspond à une classe (Personne, Organisation, Lieu)
-        * les lignes des trois tables correspondent aux individus
-        * les colonnes des tables correspondent aux propriétés des classes
+       * chaque feuille (ou table) correspond à une classe (Personne, Organisation, Lieu)
+       * les lignes des trois tables correspondent aux individus
+       * les colonnes des tables correspondent aux propriétés des classes
 
 ## Classes Objets 
-**Activité** = dans cette classe nous pouvons retrouver les individus de mon analyse, à savoir les femmes artistes italiennes de XVI au XXe siècle. J'ai décidé de nommer la classe "activité" car tous les individus sont des artistes et j'ai donc décidé de les regrouper dans la classe "activité", à savoir "artistes". Parmi les personnes analysées figuraient également les pères artistes de certaines femmes artistes, afin de comprendre combien de femmes sont issues d'une famille d'artistes. 
-
-**Organisation** = pour organisation nous entendons les écoles/académies/atelier d'art qui ont accueilli comme élèves les femmes peintres italiennes analysées. Outre le nom de l'organisation. Nous pouvons retrouver aussi des autodidactes.   
-
-**Lieu** = dans cette classe, nous trouvons les villes dans lesquelles les femmes peintres ont vécu, la région dans laquelle elles se trouvent et leurs coordonnées géographiques. L'objectif est de voir s'il existe, selon les périodes, des pôles de regroupement et de production, et comment ils évoluent dans le temps. 
-
-**Artefact** = dans cette classe, nous avons les oeuvres d'art des artistes 
-
-**Type** = dans cette classe, liée à l'artefact, nous spécifions le type d'œuvre d'art (peinture à l'huile, héliogravure, dessin,...) 
-
-**Sujet représenté** = Type de sujet que l'on peut trouver dans les œuvres d'art (portraits d'hommes, portraits de femmes, portraits de personnalités politiques, paysages, objets abstraits, natures mortes, ...) 
-
-**Métier** = Type de travail dans le domaine de l'art effectué par des artistes féminins : peintres, sculpteurs, graveurs, interprètes, nonne.
-
+chaque classe d'objets est en majuscule et au singulier et contient des propriétés
 
 ## Personne
 ---------
@@ -35,9 +22,8 @@ Dans ce fichier :
 
 ## Organisation 
 -------
-   * Nom 
-   * Type 
-   * Lieu 
+   * Nom  
+   * Lieu
 
 ## Lieu
 ------
