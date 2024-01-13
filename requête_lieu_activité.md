@@ -1,5 +1,6 @@
-Dans ce requête, j'ai relié les classes lieu et activité, c'est-à-dire que j'ai relié ma classe de femmes artistes italiennes à leur lieu d'origine. 
+Dans ce requête, j'ai relié les classes lieu et personne, c'est-à-dire que j'ai relié ma classe de femmes artistes italiennes à leur lieu d'origine. 
 
-* SELECT fk_lieu, pk_activite, a.fk_naissance, a.nom, a.prénom, l.région
-* FROM lieu AS l join activite AS a
-* ON (l.pk_lieu = a.pk_activite);
+SELECT l.nom, l.région,p.nom || ", " || p.prénom as nom_personne, pk_lieu 
+FROM personne p  
+left join lieu l ON l.pk_lieu = p.fk_lieu
+ORDER by l.nom
