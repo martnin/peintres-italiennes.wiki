@@ -4,49 +4,63 @@ Ce catalogue contient une liste de classes d'objets, ainsi que de leurs proprié
 
 Pour accéder à davantage au corpus, merci de visiter la page d'accueil du Wikipedia [Donne artiste](https://it.wikipedia.org/wiki/Progetto:WikiDonne/Donne_artiste/Voci)
 
-La première étape du travail consiste à créer un ficher avec les individus que nous allons analyser à l'intérieur. 
+La première étape du travail consiste à créer un ficher excel, que vous trouvez dans la section code, avec les individus que nous allons analyser à l'intérieur. 
 
-Dans ce fichier : 
-       * chaque feuille (ou table) correspond à une classe (Personne, Organisation, Lieu)
-       * les lignes des trois tables correspondent aux individus
-       * les colonnes des tables correspondent aux propriétés des classes
+Dans ce fichier: 
+
+    * chaque feuille (ou table) correspond à une classe (Personne, Organisation, Lieu) 
+    * les lignes des trois tables correspondent aux individus
+    * les colonnes des tables correspondent aux propriétés des classes
+
 
 ## Classes Objets 
-chaque classe d'objets est en majuscule et au singulier et contient des propriétés
+chaque classe d'objets est au singulier et contient des propriétés
 
 ## Personne
 ---------
    * Nom
-   * Prénom
- 
+   * Prenom
+   * notes
 
+## Type d'artiste 
+----------
+   * Nom 
+   * Definition 
+   * notes 
+ 
 ## Organisation 
 -------
    * Nom  
-   * Lieu
+   * notes
 
 ## Lieu
 ------
-   * Ville 
-   * Région 
-   * cordonnées géographiques 
+   * Nom 
+   * Region
+   * Cordonnées géographiques
+   * notes 
 
 ## Artefact (=oeuvre)  
 -------
    * Nom
-   * Date   
+   * Definition
+   * notes   
 
 ## Type 
 ----------
    * Nom
+   * notes
    
 ## Sujet artistique 
 -------------------
-   * sujet représenté 
+   * Nom
+   * notes
 
 ## Métier 
 ------------
-   * typologie de métier
+   * Nom
+   * Definition 
+   * notes
 
 
 
