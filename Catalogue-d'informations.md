@@ -4,7 +4,14 @@ Ce catalogue contient une liste de classes d'objets, ainsi que de leurs proprié
 
 Pour accéder à davantage au corpus, merci de visiter la page d'accueil du Wikipedia [Donne artiste](https://it.wikipedia.org/wiki/Progetto:WikiDonne/Donne_artiste/Voci)
 
-## Classe
+La première étape du travail consiste à créer un ficher avec les individus que nous allons analyser à l'intérieur. 
+
+Dans ce fichier : 
+        * chaque feuille (ou table) correspond à une classe (Personne, Organisation, Lieu)
+        * les lignes des trois tables correspondent aux individus
+        * les colonnes des tables correspondent aux propriétés des classes
+
+## Classes Objets 
 **Activité** = dans cette classe nous pouvons retrouver les individus de mon analyse, à savoir les femmes artistes italiennes de XVI au XXe siècle. J'ai décidé de nommer la classe "activité" car tous les individus sont des artistes et j'ai donc décidé de les regrouper dans la classe "activité", à savoir "artistes". Parmi les personnes analysées figuraient également les pères artistes de certaines femmes artistes, afin de comprendre combien de femmes sont issues d'une famille d'artistes. 
 
 **Organisation** = pour organisation nous entendons les écoles/académies/atelier d'art qui ont accueilli comme élèves les femmes peintres italiennes analysées. Outre le nom de l'organisation. Nous pouvons retrouver aussi des autodidactes.   
