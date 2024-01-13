@@ -1,5 +1,5 @@
-# Conceptualisation des relations selon le modèle conceptuel 
------------------
+**Conceptualisation des relations selon le modèle conceptuel**
+
 * personne (pk_personne, nom, prenom, fk_naissance, fk_fille de, fk_lieu, fk_metier, fk_sujet artistique, fk_artefact, fk_type d'artiste, notes)
 * lieu (pk_lieu, nom, region, longitude, latitude)
 * type d'artiste (pk_type d'artiste, pk_person, nom, notes)
