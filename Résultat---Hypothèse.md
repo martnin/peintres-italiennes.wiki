@@ -5,7 +5,7 @@ La création des deux graphiques, disponibles dans la section "Code", nous a per
 
 > Il est important de souligner que ces résultats ont été obtenus en n'analysant qu'un faible pourcentage des études de cas, puisque nous avons analysé principalement des femmes artistes du XVIe au XVIIe siècle. 
 
-# **Graphique_lieu** : 
+# **Graphique_lieu** : ![](https://github.com/martnin/peintres-italiennes/blob/f86041978cbd0010d464435a1bd82cfdc3736ab1/graphique_lieu.png)
 En ce qui concerne les lieux les plus fréquents où les femmes artistes sont nées et ont travaillé du XVIe au XXe siècle, on constate que Rome, Bologne, Crémone et Florence sont les villes où sont nées le plus grand nombre de femmes artistes, suivies de Venise en deuxième position, et de Moncalvo et Naples en troisième position. 
 
 Il serait intéressant de poursuivre l'analyse des données pour voir si ces centres évoluent dans le temps et lesquels restent inchangés. 
