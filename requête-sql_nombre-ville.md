@@ -1,4 +1,4 @@
-    SELECT nom as ville, COUNT(*) as nombre  -- * on selectionne toute la table et on calcule 
-    From "v_lieu_personne " as vlp -- tableau de référence 
+    SELECT nom as ville, COUNT(*) as nombre  
+    From "v_lieu_personne " as vlp 
              Group by nom 
              ORDER by nom;
