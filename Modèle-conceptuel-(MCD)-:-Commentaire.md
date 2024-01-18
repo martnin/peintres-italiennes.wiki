@@ -12,7 +12,7 @@ Dans le modèle conceptuel, nous avons décidé de colorer les tabelles, c'est-�
 
 **Type d'artiste** = différents types d'artistes, tels que les sculpteurs, les peintres, les portraitistes, etc. (PI)
 
-**Lieu géographique** = Les lieux de naissance des femmes artistes sont répartis entre les villes et les royaumes italiens, avec quelques cas européens. (PI)
+**Lieu** = Les lieux de naissance des femmes artistes sont répartis entre les villes et les royaumes italiens, avec quelques cas européens. (PI)
 
 **Organisation** = classe dans laquelle on trouve les organisations dans lesquelles les artistes ont étudié, par exemple les académies, les écoles techniques, les ateliers. Dans cette classe, on trouve également l'apprentissage autodidacte, à la maison, mais aussi dans les monastères. (PI)
 
@@ -24,7 +24,7 @@ Dans le modèle conceptuel, nous avons décidé de colorer les tabelles, c'est-�
 
 **Metier** = le travail effectué par l'artiste, qui peut être un peintre, un sculpteur, mais aussi un poète, un architecte ou, dans de nombreux cas, une religieuse. 
 
-**naissance** = moment où la personne est nait
+**Naissance** = moment où la personne est nait
 
 **Poursuit** = Le fait d'avoir telle occupation ou activité, mais aussi avoir fait telles études, durant telle période. Nous sommes devant à une classe temporalité (TE)
 
