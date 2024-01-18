@@ -10,7 +10,7 @@ Dans le modèle conceptuel, nous avons décidé de colorer les tabelles, c'est-�
   
 **Personne** = artistes italiennes du XVIe jusqu'au XXe siècle. Parmi les femmes artistes, on trouve aussi des hommes, à savoir les pères des femmes artistes. (PI)
 
-**Type d'artiste** = différents types d'artistes, tels que les sculpteurs, les peintres, les portraitistes, etc. (PI)
+**Type artiste** = différents types d'artistes, tels que les sculpteurs, les peintres, les portraitistes, etc. (PI)
 
 **Lieu** = Les lieux de naissance des femmes artistes sont répartis entre les villes et les royaumes italiens, avec quelques cas européens. (PI)
 
