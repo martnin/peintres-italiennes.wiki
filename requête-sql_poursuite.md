@@ -1,8 +1,8 @@
     SELECT p.nom || ", " || p.prenom as nom_personne, prs.annee_de_debut, prs.annee_de_fin, prs.fk_organisation, o.nom as nom_organisation, prs.fk_metier, m.nom as nom_metier 
     FROM poursuite as prs
-	Left join personne p
+        Left join personne p
                          on prs.fk_personne = p.pk_personne
-	Left join organisation o 
+        Left join organisation o 
                          on o.pk_organisation = prs.fk_organisation 
-	Left join "metier " as m 
+        Left join "metier " as m 
                          on m.pk_metier = prs.fk_metier;
