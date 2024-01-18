@@ -10,7 +10,7 @@ En ce qui concerne les lieux les plus fréquents où les femmes artistes sont n�
 
 Il serait intéressant de poursuivre l'analyse des données pour voir si ces centres évoluent dans le temps et lesquels restent inchangés. 
 
-# **Graphique_metier** : 
+# **Graphique_metier** : ![](https://github.com/martnin/peintres-italiennes/blob/f86041978cbd0010d464435a1bd82cfdc3736ab1/graphique_metier.png)
 En ce qui concerne les professions exercées par le groupe de femmes artistes analysées, on constate que la plupart d'entre elles sont des artistes. 
 > Il s'agit d'une information très vague qui provient du fait que les femmes artistes pour longtemps n'ont pas fait l'objet d'étude pour les historiens et que, par conséquent, beaucoup d'informations ne sont pas présentes ou sont généralisées. 
 
