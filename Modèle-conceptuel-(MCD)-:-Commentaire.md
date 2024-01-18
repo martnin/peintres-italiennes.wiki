@@ -12,7 +12,7 @@ Dans le modèle conceptuel, nous avons décidé de colorer les tabelles, c'est-�
 
 **Type artiste** = différents types d'artistes, tels que les sculpteurs, les peintres, les portraitistes, etc. (PI)
 
-**Lieu** = Les lieux de naissance des femmes artistes sont répartis entre les villes et les royaumes italiens, avec quelques cas européens. (PI)
+**Lieu** = Les lieux de naissance des femmes artistes sont répartis entre les villes et les régions italiens, avec quelques cas européens. (PI)
 
 **Organisation** = classe dans laquelle on trouve les organisations dans lesquelles les artistes ont étudié, par exemple les académies, les écoles techniques, les ateliers. Dans cette classe, on trouve également l'apprentissage autodidacte, à la maison, mais aussi dans les monastères. (PI)
 
