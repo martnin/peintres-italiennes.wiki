@@ -1,4 +1,4 @@
-À cette stade de la recherche, nous avons l'opportunité de proposer des réponses (hypothétiques) à la problématique. 
+À cette stade de la recherche, nous avons l'opportunité de proposer des premières réponses, encore hypothétiques, à la problématique. 
 
 En effet, grâce à l'analyse des données et au traitement de view_sql, nous avons pu émettre des hypothèses sur les centres de production/naissance des femmes artistes au fil du temps et de leurs professions. 
 La création des deux graphiques, disponibles dans la section "Code", nous a permis de montrer ces résultats de manière schématique. 
