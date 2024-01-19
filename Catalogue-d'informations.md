@@ -15,6 +15,8 @@ Après avoir identifié toutes les classes d'objets, sélectionnées en fonction
 
 Dans le modèle conceptuel, les relations entre les classes sont introduites, en particulier lorsqu'il existe une relation n...n, qui dans notre cas sont au nombre de 4.
 
+Après avoir crée les tables dans le modèle conceptuel nous pouvons interroger les données à travers un langage sql ([Définition](https://fr.wikipedia.org/wiki/Structured_Query_Language)).
+
 ## Classes Objets 
 chaque classe d'objets est au singulier et contient des propriétés
 
