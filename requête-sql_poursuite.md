@@ -1,3 +1,5 @@
+Dans cette requête nous présentons les parcours académiques et les métiers des artistes et leur temporalité:     
+
     SELECT p.nom || ", " || p.prenom as nom_personne, prs.annee_de_debut, prs.annee_de_fin, prs.fk_organisation, o.nom as nom_organisation, prs.fk_metier, m.nom as nom_metier 
     FROM poursuite as prs
         Left join personne p
