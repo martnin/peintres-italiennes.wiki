@@ -1,4 +1,4 @@
-Cette requête présente les différentes métiers de femmes artistes et leur référence : 
+Cette requête présente les différentes métiers de femmes artistes et la somme de leur références : 
 
     SELECT nom_metier as metier, COUNT(*) as nombre
     From v_poursuite_personne as vpp 
