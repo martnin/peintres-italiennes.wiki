@@ -9,7 +9,7 @@ Dans cette requête nous présentons les parcours académiques et les métiers d
         Left join "metier " as m 
                          on m.pk_metier = prs.fk_metier;
 
-Combien et quels femmes ont été autodidacte: 
+Combien et quels femmes ont été autodidactes: 
 
     SELECT vpp.nom_personne, vpp.nom_organisation
     FROM v_poursuite_personne AS vpp 
