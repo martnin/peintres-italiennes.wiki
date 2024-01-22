@@ -1,8 +1,8 @@
-* activite (pk_activité, nom, prenom, fk_date de naissance, fk_lieu, notes)
+* personne (pk_personne, nom, prenom, fk_date de naissance, fk_lieu, notes)
 
 * organisation (pk_organisation, nom, fk_lieu, définition, notes)
 
-* métier (pk_metier, nom, définition, notes)
+* metier (pk_metier, nom, définition, notes)
 
 * poursuite (pk_poursuite, fk_activite, fk_metier, fk_organisation,annee_de_debut, annee_de_fin)
 
